@@ -785,7 +785,7 @@ cmd({
         section(t('s_contact'));
         kv(t('l_email'), [link('mailto:' + SOCIALS.email, SOCIALS.email), ' ', linkbtn(t('l_copy'), copyEmail)]);
         kv(t('l_phone'), link('tel:' + SOCIALS.phoneTel, SOCIALS.phone));
-        kv(t('l_resume'), [link(RESUME_URL, RESUME_FILE), ' ', linkbtn(t('l_open'), () => openResume(false))]);
+        kv(t('l_resume'), [link(RESUME_URL, 'View Resume on Notion'), ' ', linkbtn(t('l_open'), () => openResume(false))]);
         SOCIALS.profiles.forEach(p => kv(p.label, link(p.url, p.url.replace(/^https:\/\//, ''))));
         blank(); addLine([span(t('m_contactHint'), 'dim')]);
         blank();
